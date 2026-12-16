@@ -65,7 +65,7 @@ iPhone / Apple Watch 版（温浴の記録アプリ）は App Store で配信中
 ### お願い（2 つ）
 
 1. **14 日間、参加を続けてください。**製品版の公開に必要です。
-2. **気づいたことを [フィードバックフォーム](../feedback.html) で送ってください。**「ご利用のソフトウェア」は「Android版アプリ」を選びます。
+2. **気づいたことを [フィードバックフォーム](../feedback.html) で送ってください。**「ご利用のアプリ」は「MaxRecovery Timer（Pixel Watch・Android）」を選びます。
 
 ### 参加の条件
 
@@ -127,7 +127,7 @@ The iPhone / Apple Watch version (a hot-bath tracker) is on the App Store: [Japa
 ### Two requests
 
 1. **Stay in the test for 14 days.** We need this to release the app on Google Play.
-2. **Send what you notice through the [feedback form](../feedback.html).** The form is in Japanese: under "ご利用のソフトウェア" (software), choose "Android版アプリ".
+2. **Send what you notice through the [feedback form](../feedback.html).** Under "App", choose "MaxRecovery Timer（Pixel Watch・Android）".
 
 ### Requirements
 
@@ -161,6 +161,6 @@ If "Become a tester" does not appear, check that your browser is signed in with 
 
 ### Contact
 
-Questions are welcome through the [feedback form](../feedback.html). To get a reply, fill in "メールアドレス" (email address) on the form. News is posted on X: [@anraku_tech](https://x.com/anraku_tech).
+Questions are welcome through the [feedback form](../feedback.html). To get a reply, fill in "Email" on the form. News is posted on X: [@anraku_tech](https://x.com/anraku_tech).
 
 </div>
