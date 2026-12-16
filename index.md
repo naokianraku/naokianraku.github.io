@@ -43,11 +43,22 @@ available for **Apple Watch / iPhone** and **Pixel Watch / Android**.
 ※ プライバシーポリシーと利用規約は日英バイリンガル 1 ページ構成。
 ※ Privacy Policy and Terms of Use are kept as a single bilingual page.
 
+### Max Sauna
+
+温浴の記録と心拍データから、温浴後の回復を点数にするアプリ。**Apple Watch / iPhone** 用です。
+
+Records your hot-bath sessions and turns your heart-rate recovery into a score,
+for **Apple Watch / iPhone**.
+
+**App Store:** [日本語](https://apps.apple.com/jp/app/max-sauna/id6829125799) ・ [English](https://apps.apple.com/us/app/max-sauna/id6829125799)
+
+- プライバシーポリシー / Privacy Policy: [maxsauna-privacy.html](maxsauna-privacy.html)
+
 ---
 
 ## Support / サポート
 
-- Feedback / フィードバック: [フォーム / form](feedback.html)
-- 対応状況 / Fixed issues: [対応済みの不具合一覧 / list](feedback-status.html)
+- Feedback / フィードバック（全アプリ共通 / all apps）: [フォーム / form](feedback.html)
+- 対応状況 / Fixed issues（MaxRecovery Timer）: [対応済みの不具合一覧 / list](feedback-status.html)
 - Contact / 連絡先: anraku.tech@gmail.com
 - お知らせ / News: [X @anraku_tech](https://x.com/anraku_tech)
