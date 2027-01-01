@@ -7,7 +7,7 @@ title: Privacy Policy — Max Sauna (Wear OS & Android)
 **Last updated / 最終更新:** 2027-01-01
 **Effective date / 施行日:** (set on Google Play release / Google Play 公開日に設定)
 **Developer / 開発者:** Anraku Tech (Naoki Anraku / 安樂直樹, an individual developer / 個人開発者)
-**Contact / 連絡先:** anraku.tech@gmail.com
+**Contact / 連絡先:** support@anraku-tech.com
 
 [English](#english) ・ [日本語](#日本語)
 
@@ -152,7 +152,7 @@ This Privacy Policy may be updated. Material changes will be reflected on this p
 
 ### 15. Contact
 
-Questions about this Privacy Policy: anraku.tech@gmail.com
+Questions about this Privacy Policy: support@anraku-tech.com
 
 ---
 
@@ -292,4 +292,4 @@ Health Connect は**任意**で、**設定 → Health Connect** で接続する�
 
 ### 15. お問い合わせ
 
-本ポリシーに関するお問い合わせ: anraku.tech@gmail.com
+本ポリシーに関するお問い合わせ: support@anraku-tech.com
