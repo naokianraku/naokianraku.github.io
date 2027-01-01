@@ -1,8 +1,8 @@
 ---
-title: Privacy Policy — Max Sauna (Wear OS & Android)
+title: Privacy Policy — Max Sauna Timer (Wear OS & Android)
 ---
 
-# Privacy Policy / プライバシーポリシー — Max Sauna for Wear OS & Android
+# Privacy Policy / プライバシーポリシー — Max Sauna Timer for Wear OS & Android
 
 **Last updated / 最終更新:** 2027-01-01
 **Effective date / 施行日:** (set on Google Play release / Google Play 公開日に設定)
@@ -19,7 +19,7 @@ For the iPhone & Apple Watch version, see [this page](../maxsauna-privacy.html).
 
 ### 1. Overview
 
-Max Sauna ("the App") is a Pixel Watch (Wear OS) and Android phone app that times hot-bath and sauna sessions and records heart-rate-based data. This Privacy Policy explains what data the App handles and how.
+Max Sauna Timer ("the App") is a Pixel Watch (Wear OS) and Android phone app that times hot-bath and sauna sessions and records heart-rate-based data. This Privacy Policy explains what data the App handles and how.
 
 **The developer does not operate any server and does not collect, receive, or store your personal data.** Your session data, heart-rate data, and location data stay on your devices (your watch and your phone) as local files. The App has no developer-side cloud account and no login to the developer. When your watch and phone are paired, finished sessions are transferred directly from the watch to the phone over the Wearable Data Layer (Bluetooth/Wi-Fi); they are not routed through the developer or any cloud of the App. The developer has no access to your data. (If Android's backup is turned on for your devices, Android may also back up a copy of the App's data to your Google Account — see Section 3.)
 
@@ -160,7 +160,7 @@ Questions about this Privacy Policy: support@anraku-tech.com
 
 ### 1. 概要
 
-Max Sauna（以下「本アプリ」）は、温浴・サウナのセッションを計測し心拍ベースのデータを記録する Pixel Watch（Wear OS）/ Android スマートフォン用アプリです。本ポリシーは、本アプリが扱うデータとその取扱いを説明します。
+Max Sauna Timer（以下「本アプリ」）は、温浴・サウナのセッションを計測し心拍ベースのデータを記録する Pixel Watch（Wear OS）/ Android スマートフォン用アプリです。本ポリシーは、本アプリが扱うデータとその取扱いを説明します。
 
 **開発者はサーバーを一切運用しておらず、利用者の個人データを収集・受領・保管しません。** セッションデータ・心拍データ・位置情報は利用者の端末（ウォッチとスマートフォン）内にローカルファイルとして留まります。開発者側のクラウドアカウントや開発者へのログインはありません。ウォッチとスマートフォンをペアリングしている場合、終了したセッションは Wearable Data Layer（Bluetooth / Wi-Fi）を通じてウォッチからスマートフォンへ直接転送され、開発者やアプリのクラウドを経由することはありません。開発者はこれらにアクセスできません。（端末で Android のバックアップがオンになっている場合は、Android が本アプリのデータのコピーを利用者の Google アカウントにバックアップすることもあります。第 3 条参照）
 
